@@ -28,15 +28,15 @@
 		"sortablejs": "^1.15.7"
 	},
 	"devDependencies": {
-		"@wordpress/prettier-config": "^4.55.0",
-		"autoprefixer": "^10.5.5",
+		"@wordpress/prettier-config": "^4.57.0",
+		"autoprefixer": "^10.7.1",
 		"browserslist-to-esbuild": "^2.1.1",
-		"postcss": "^8.5.28",
-		"postcss-custom-media": "^12.0.1",
-		"postcss-import": "^17.0.0",
-		"postcss-nested": "^8.0.1",
+		"postcss": "^8.5.34",
+		"postcss-custom-media": "^12.0.4",
+		"postcss-import": "^17.0.1",
+		"postcss-nested": "^9.0.1",
 		"prettier": "npm:wp-prettier@3.9.6",
-		"vite": "^8.2.2"
+		"vite": "^8.4.1"
 	},
 	"packageManager": "pnpm@12.4.1",
 	"engines": {
